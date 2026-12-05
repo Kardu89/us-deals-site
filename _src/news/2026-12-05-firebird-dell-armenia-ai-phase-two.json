@@ -1,0 +1,37 @@
+{
+  "slug": "firebird-dell-armenia-ai-phase-two",
+  "date": "2026-12-05",
+  "status": "draft",
+  "countries": ["United States", "Armenia"],
+  "title": "Firebird and Dell take Armenia&rsquo;s AI factory <b>into phase two</b>",
+  "dek": "US-based Firebird has chosen Dell Technologies for the next stage of its AI factory near Hrazdan, and Armenia&rsquo;s high-tech minister says the second phase, worth several billion dollars, is approved and under way.",
+  "figs": [["USD 500m", "first-phase investment, opened near Hrazdan on 8 August 2026"], ["~50,000", "NVIDIA Vera Rubin GPUs planned for phase two, per Armenia&rsquo;s government"], ["400+ MW", "planned total platform capacity once all approved phases are built"]],
+  "sections": [
+    {"h": "What happened", "p": [
+      "On 21 November 2026, Firebird, a US-based AI infrastructure company, announced that it had selected Dell Technologies to support the next phase of its AI infrastructure in Armenia. The first phase, a cluster near Hrazdan built on Dell PowerRack systems with Dell PowerEdge servers and NVIDIA Blackwell GPUs, is complete and open to researchers, developers and companies. The next phase is meant to serve AI training and inference for enterprise customers worldwide.",
+      "The same day, Prime Minister Nikol Pashinyan met Adrian McDonald, Dell&rsquo;s President for Europe, the Middle East and Africa, who said Dell was ready to discuss expanding its programmes in Armenia. On 25 November, Dell founder Michael Dell wrote that the company was expanding its partnership with Firebird to give Armenia additional computing power, and described the country as becoming a global hub for AI infrastructure.",
+      "In early December, Davit Tadevosyan, Armenia&rsquo;s Minister of High-Tech Industry and Artificial Intelligence, told a press briefing in parliament that the second phase and its capacity have been approved and that work is under way. He put the investment at several billion dollars and said the exact figure would be published later."
+    ]},
+    {"h": "The project so far", "p": [
+      "According to the Armenian government, the AI factory opened on 8 August 2026 on a site of about 200,000 square metres near Hrazdan. Phase one cost USD 500 million and runs more than 6,000 NVIDIA Blackwell GPUs with about 18 MW of capacity and around 100 permanent jobs.",
+      "Phase two is planned at about 50,000 NVIDIA Vera Rubin GPUs, with total investment the government earlier put above USD 4 billion and staff rising to about 300. It rests on a US export licence for 41,000 NVIDIA GB300 chips, announced during US Vice President JD Vance&rsquo;s visit to Yerevan in February 2026. A third, already approved phase is due by the end of 2027 and would take the platform above 100,000 GPUs and 400 MW.",
+      "The Armenian state is also a customer: in April 2026 the high-tech ministry agreed to buy USD 25 million of computing resources from Firebird for researchers, universities and startups. NVIDIA has said it intends to invest in Firebird, following an earlier investment by CoreWeave."
+    ]}
+  ],
+  "why": [
+    "A US-licensed GPU cluster of this size lets international companies rent large-scale AI computing in the South Caucasus, which draws technology firms, integrators and service providers to Armenia.",
+    "Phases two and three need power, grid connections, cooling, construction and industrial land around Hrazdan, plus offices and housing for a growing technical workforce: a pipeline of work for contractors, developers and lenders.",
+    "With Dell and NVIDIA committed, the project becomes a reference case for US suppliers and investors weighing data centres elsewhere in the region, including Georgia and Azerbaijan."
+  ],
+  "risk": "The exact size of the second-phase investment has not been published, GPU and capacity figures differ between sources, and the later phases depend on power supply and continued US export approvals.",
+  "sources": [
+    {"title": "Firebird selects Dell Technologies to support next phase of AI infrastructure expansion in Armenia", "outlet": "Firebird", "date": "21 November 2026", "url": "https://www.firebird.ai/news-firebird-selects-dell-technologies-to-support-next-phase-of-ai-infrastructure-ex.html"},
+    {"title": "Dell Technologies founder says Armenia is transforming into a global hub for AI infrastructure", "outlet": "ARKA Telecom", "date": "25 November 2026", "url": "https://arkatelecom.am/en/news/development/dell-technologies-founder-says-armenia-is-transforming-into-a-global-hub-for-ai-infrastructure/"},
+    {"title": "Firebird&rsquo;s AI data center expansion in Armenia underway with several billion dollars in planned investment, says minister", "outlet": "Armenpress", "date": "December 2026", "url": "https://armenpress.am/en/article/1267176"},
+    {"title": "Nikol Pashinyan visits the AI factory", "outlet": "Prime Minister of Armenia", "date": "8 August 2026", "url": "https://primeminister.am/en/press-release/item/2026/08/08/Nikol-Pashinyan-visit-to-AI-factory"},
+    {"title": "Firebird launches CIS region&rsquo;s largest AI factory in Armenia", "outlet": "NVIDIA", "date": "8 August 2026", "url": "https://blogs.nvidia.com/blog/firebird-ai-factory-armenia-blackwell-rubin-dsx/"},
+    {"title": "US firm Firebird to expand AI supercomputing hub in Armenia with $4bn investment", "outlet": "bne IntelliNews", "date": "10 February 2026", "url": "https://www.intellinews.com/us-firm-firebird-to-expand-ai-supercomputing-hub-in-armenia-with-4bn-investment-425305/"}
+  ],
+  "linkedin": "About 50,000 NVIDIA GPUs: that is the planned scale of phase two of US company Firebird's AI factory in Armenia, which Armenia's high-tech minister says is approved and under way, with several billion dollars of investment.\n\nFirebird has chosen Dell Technologies for the next phase near Hrazdan. Phase one opened in August: USD 500 million and more than 6,000 NVIDIA Blackwell GPUs. With a third phase already approved, the platform is planned to exceed 400 MW by the end of 2027.\n\nWhat it means: large-scale AI computing needs power, construction, industrial land and housing for skilled staff, and it gives US suppliers and investors a reference project in the South Caucasus, the US to Caucasus bridge GESA Group works on.\n\nSource: Firebird, Armenpress and the Government of Armenia, August-December 2026\n\n#Armenia #USA #AI #DataCenters #Investment",
+  "linkedin_status": "awaiting approval"
+}
