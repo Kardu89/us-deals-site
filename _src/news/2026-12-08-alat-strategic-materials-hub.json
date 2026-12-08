@@ -1,0 +1,38 @@
+{
+  "slug": "alat-strategic-materials-hub",
+  "date": "2026-12-08",
+  "status": "draft",
+  "countries": ["United States", "Azerbaijan"],
+  "title": "The US and Azerbaijan put a clock <b>on the Alat strategic materials hub</b>",
+  "dek": "A memorandum signed in Washington on 1 December 2026 sets aside a site in the Alat Free Economic Zone for storing and processing critical minerals, and two US agencies are already funding the feasibility study and the legal groundwork.",
+  "figs": [["90 days", "to discuss a joint implementation plan, with coordinators due within 30 days"], ["15m t", "yearly capacity of the Baku port at Alat today, planned to rise to 25m t"], ["2", "US agencies already at work: USTDA and Commerce&rsquo;s CLDP"]],
+  "sections": [
+    {"h": "What happened", "p": [
+      "On 1 December 2026, during President Ilham Aliyev&rsquo;s visit to Washington, Azerbaijan&rsquo;s Foreign Minister Jeyhun Bayramov and US Secretary of State Marco Rubio signed a memorandum of understanding on establishing and developing the Alat Strategic Materials and Supply Chain Center. Our note of 2 December listed this memorandum in passing as part of the Washington package; details published since show what it sets in motion.",
+      "The memorandum provides for a dedicated site within the Alat Free Economic Zone, next to the Baku International Sea Trade Port. It also sets a timetable: within 30 days of signing the two sides are to appoint coordinators and a joint coordination mechanism, within 90 days to discuss a joint implementation plan, and within six months to review progress on draft regulations and readiness for pilot projects."
+    ]},
+    {"h": "What the US side brings", "p": [
+      "Two US government programmes are already involved. The US Trade and Development Agency (USTDA) is funding a feasibility study for the hub, and the Commercial Law Development Program of the US Department of Commerce is providing technical assistance on its legal and regulatory framework.",
+      "The memorandum builds on a framework document on critical minerals and rare earth elements that Azerbaijan&rsquo;s Economy Minister Mikayil Jabbarov and US Assistant Secretary of State Caleb Orr signed in Baku on 1 June 2026, at the first Azerbaijan&ndash;US Economic Dialogue. The new Charter on Comprehensive Strategic Partnership, signed the same day as the memorandum, commits both governments to develop logistics, storage, aggregation and processing of critical minerals in Azerbaijan."
+    ]},
+    {"h": "Why Alat", "p": [
+      "Alat already hosts the Baku International Sea Trade Port, the main Caspian gateway on the Middle Corridor. According to Report.az, the port handles up to 15 million tonnes a year, with an expansion planned to 25 million tonnes and 500,000 TEU of containers.",
+      "On the Azerbaijani side, state miner AzerGold has championed the idea. Its chairman Zakir Ibrahimov presented a plan for a critical minerals hub at Alat in September, and in November said Azerbaijan could combine processing and logistics rather than act only as a supplier of raw materials."
+    ]}
+  ],
+  "why": [
+    "A hub for storing and processing critical minerals inside a free economic zone next to a port will need warehousing, processing plants and industrial land, a pipeline for developers, contractors and industrial real estate investors.",
+    "Flows of ores, concentrates and metals rely on trade finance, offtake contracts, inspection and insurance, which opens room for banks and commodity traders on the US&ndash;Azerbaijan route.",
+    "US agencies are involved from the feasibility stage, which gives US engineering firms, equipment suppliers and investors an early view of the project before tenders."
+  ],
+  "risk": "The memorandum is a framework, not an investment: no budget, operator or investors have been announced, the feasibility study is still under way, and pilot projects depend on regulations that are due to be drafted over the coming months.",
+  "sources": [
+    {"title": "From energy to critical minerals: Alat marks a new stage in Azerbaijan&rsquo;s economic transformation", "outlet": "Report.az", "date": "4 December 2026", "url": "https://report.az/en/analytics/from-energy-to-critical-minerals-alat-marks-a-new-stage-in-azerbaijan-s-economic-transformation-analysis"},
+    {"title": "Jeyhun Bayramov announces signing of three important documents between Azerbaijan and US", "outlet": "APA", "date": "2 December 2026", "url": "https://en.apa.az/foreign-policy/jeyhun-bayramov-announces-signing-of-three-important-documents-between-azerbaijan-and-us-539729"},
+    {"title": "Azerbaijan, U.S. to create strategic material hub, develop AI cooperation", "outlet": "Interfax", "date": "1 December 2026", "url": "https://interfax.com/newsroom/top-stories/120108/"},
+    {"title": "US, Azerbaijan sign Middle Corridor critical minerals hub deal", "outlet": "Mining.com.au", "date": "7 December 2026", "url": "https://mining.com.au/us-azerbaijan-sign-middle-corridor-critical-minerals-hub-deal/"},
+    {"title": "Azerbaijan has potential to become regional critical minerals hub, AzerGold says", "outlet": "Trend", "date": "23 November 2026", "url": "https://www.trend.az/azerbaijan/4249499.html"}
+  ],
+  "linkedin": "90 days: that is the deadline the US and Azerbaijan have set to discuss a joint implementation plan for a strategic materials hub at Alat, next to the Port of Baku.\n\nThe memorandum was signed in Washington on 1 December by Azerbaijan's Foreign Minister and the US Secretary of State. It sets aside a site in the Alat Free Economic Zone, with coordinators due within 30 days. The US Trade and Development Agency is funding a feasibility study, and the Commerce Department's Commercial Law Development Program is helping with the legal framework.\n\nWhat it means: storing and processing critical minerals on the Middle Corridor will need industrial sites, warehousing and trade finance, the kind of US to Caucasus links GESA Group helps to build.\n\nSource: Report.az, APA and Interfax, December 2026\n\n#Azerbaijan #USA #CriticalMinerals #MiddleCorridor #TradeFinance",
+  "linkedin_status": "awaiting approval"
+}
