@@ -1,0 +1,34 @@
+{
+  "slug": "white-house-caucasus-deal-tally",
+  "date": "2026-12-17",
+  "status": "draft",
+  "countries": ["United States", "Azerbaijan", "Armenia"],
+  "title": "Washington puts a number on its Caucasus deals: <b>about USD 30 billion</b>",
+  "dek": "A White House fact sheet published after the G20 summit in Miami says US companies have secured nearly USD 20 billion in deals with Azerbaijani entities and about USD 10 billion with Armenian entities, and the US expects the Trump Route through southern Armenia to start operating in 2027.",
+  "figs": [["~USD 20bn", "deals secured by US companies with Azerbaijani entities, White House fact sheet of 16 December 2026"], ["~USD 10bn", "deals secured by US companies with Armenian entities since August 2025, of which almost USD 9bn in AI"], ["2027", "year the US expects the Trump Route (TRIPP) to become operational"]],
+  "sections": [
+    {"h": "What happened", "p": [
+      "On 16 December 2026 the White House published a fact sheet on the deals announced around the G20 summit in Miami. For the first time it gives an official US tally of what American companies have signed in the South Caucasus. With Azerbaijani entities the total is put at nearly USD 20 billion: more than USD 10 billion in critical minerals, more than USD 5 billion in energy, more than USD 3 billion in digital infrastructure and cloud computing, and USD 250 million in real estate. The fact sheet says the energy figure is expected to grow by a further USD 40&ndash;50 billion.",
+      "With Armenian entities the total is about USD 10 billion since August 2025, of which almost USD 9 billion is in artificial intelligence (the fact sheet calls it super intelligence) and USD 1 billion in critical minerals. The fact sheet does not name the companies, the projects or the Armenian and Azerbaijani counterparties, and it gives no timeline for the investments. Our earlier notes covered several of the deals that are likely to sit behind these totals, including the USD 10.2 billion package signed in Washington on 1 December, Firebird&rsquo;s AI factory near Hrazdan and SOCAR&rsquo;s purchases in US gas; this note covers the new official total, not a new single deal."
+    ]},
+    {"h": "The Trump Route gets a wider group of backers", "p": [
+      "On 15 December, on the sidelines of the summit at Doral, Florida, the US, Armenia and Azerbaijan signed the Trump Route for International Peace and Prosperity Accords Declaration, joined by Türkiye, Kazakhstan and Uzbekistan. The document describes the route through southern Armenia, linking mainland Azerbaijan with Nakhchivan, as reopening an Asia&ndash;Europe connection closed for decades and open to all who respect the laws of the countries it crosses.",
+      "President Trump said he expects the route to become operational in 2027. President Aliyev said it would cover not only rail and roads but also fibre-optic and power cables and possibly oil and gas pipelines, and proposed a permanent consultative council on the project meeting at least once a year. The declaration itself sets no construction timeline and no investment amounts. On the US&ndash;Armenia side, the TRIPP Development Company, 74% held through the US International Development Finance Corporation, already has an approved shareholders&rsquo; agreement, and preparatory work on the railway section has begun."
+    ]}
+  ],
+  "why": [
+    "An official US figure of about USD 30 billion across Azerbaijan and Armenia confirms that the region is now a commercial priority in Washington, which matters for US investors, lenders and insurers weighing country risk.",
+    "The split by sector (critical minerals, energy, AI and data centres, digital infrastructure, real estate) shows where contracts, financing and advisory work are most likely to follow on both sides of the US&ndash;Caucasus bridge.",
+    "A 2027 target for the Trump Route gives logistics companies, traders and banks a date to plan around for the new transit link and the infrastructure and trade finance it will need."
+  ],
+  "risk": "The totals are White House figures without a list of companies or projects, many of the deals behind them are memoranda or framework agreements rather than money already invested, and the 2027 opening of the route is a target, not a contracted date.",
+  "sources": [
+    {"title": "President Trump&rsquo;s strong leadership delivers billions in deals for Americans at G20 Miami (fact sheet)", "outlet": "The White House", "date": "16 December 2026", "url": "https://www.whitehouse.gov/fact-sheets/2026/12/president-trumps-strong-leadership-delivers-billions-in-deals-for-americans-at-g20-miami/"},
+    {"title": "White House details $20B in US commercial deals with Azerbaijan", "outlet": "Trend", "date": "17 December 2026", "url": "https://www.trend.az/azerbaijan/4258961.html"},
+    {"title": "US companies have concluded deals with Armenian entities worth $10 billion &ndash; White House", "outlet": "ARKA", "date": "17 December 2026", "url": "https://arka.am/en/news/politics/us-companies-have-concluded-deals-with-armenian-entities-worth-10-billion-white-house/"},
+    {"title": "President Ilham Aliyev attends signing of Trump Route for International Peace and Prosperity Accords Declaration in Miami", "outlet": "Trend", "date": "15 December 2026", "url": "https://trend.az/azerbaijan/4258130.html"},
+    {"title": "US, Armenia, Azerbaijan, Türkiye, Kazakhstan and Uzbekistan sign declaration on TRIPP transit corridor", "outlet": "Georgia Today", "date": "17 December 2026", "url": "https://georgiatoday.ge/us-armenia-azerbaijan-turkiye-kazakhstan-and-uzbekistan-sign-declaration-on-tripp-transit-corridor"}
+  ],
+  "linkedin": "About USD 30 billion: that is the White House tally of deals US companies have secured in Azerbaijan and Armenia.\n\nThe fact sheet published on 16 December after the G20 in Miami puts deals with Azerbaijani entities at nearly USD 20 billion, led by critical minerals, energy and digital infrastructure. Deals with Armenian entities come to about USD 10 billion since August 2025, almost USD 9 billion of it in AI. A day earlier the US, Armenia and Azerbaijan signed the Trump Route Accords Declaration, and Washington expects the route to open in 2027.\n\nWhat it means: the deals now need contracts, financing and partners on both sides, exactly the US to Caucasus bridge GESA Group works on.\n\nSource: The White House, Trend, ARKA, December 2026\n\n#USA #Azerbaijan #Armenia #TRIPP #Investment",
+  "linkedin_status": "awaiting approval"
+}
