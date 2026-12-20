@@ -1,0 +1,45 @@
+{
+  "slug": "apollo-fluor-sumgayit-refinery",
+  "date": "2026-12-20",
+  "status": "draft",
+  "countries": ["United States", "Azerbaijan"],
+  "title": "US capital and US engineering line up <b>behind Azerbaijan&rsquo;s new refinery</b>",
+  "dek": "Apollo has signed a framework with SOCAR to finance up to USD 8 billion of a new oil refinery in Sumgayit, and Texas-based Fluor has been hired as the project&rsquo;s management consultant to take it towards a final investment decision.",
+  "figs": [
+    ["up to USD 8bn", "financing framework for the Sumgayit refinery through Apollo-managed funds, as a non-controlling equity stake"],
+    ["6.5m t", "yearly crude processing capacity planned, about 130,000 barrels a day"],
+    ["31 Mar 2027", "target date for the definitive agreements that would make the framework binding"]
+  ],
+  "sections": [
+    {
+      "h": "What happened",
+      "p": [
+        "On 12 December 2026, on the sidelines of the G20 summit in Miami, Azerbaijan&rsquo;s state oil company SOCAR and the US investment firm Apollo signed a financing framework agreement for a new oil refinery in Sumgayit, north of Baku. According to APA, the framework covers up to USD 8 billion, to be provided by Apollo-managed funds as a non-controlling equity investment. The plant is designed to process 6.5 million tonnes of crude a year, roughly 130,000 barrels a day, and is meant to replace SOCAR&rsquo;s Heydar Aliyev refinery in Baku.",
+        "SOCAR keeps control: it appoints three of the four board members, including the chairman, and Azerbaijani state entities keep at least 70% of the economic and controlling interests. SOCAR will manage design and construction, supply the crude and take the products under a long-term tolling agreement, and the money is to be booked as equity rather than debt. Apollo&rsquo;s investment committee approval is expected by 28 February 2027 and definitive agreements by 31 March 2027. The structure follows the roughly USD 1 billion TANAP pipeline transaction SOCAR and Apollo closed earlier in 2026."
+      ]
+    },
+    {
+      "h": "Fluor takes the project management role",
+      "p": [
+        "On 16 December Fluor, based in Irving, Texas, announced that SOCAR had selected it as project management consultant for the integrated refinery and petrochemical project in Sumgayit. Working in a joint team with SOCAR, Fluor will review the front-end engineering and design work, validate the cost estimate, run the tender for the engineering, procurement and construction contract and prepare the project for a final investment decision. It is also helping SOCAR prepare a new steam cracker on the same site.",
+        "The contract value was not disclosed; Fluor will book it in the fourth quarter of 2026. The plant is to produce Euro 5 fuels (LPG, gasoline, diesel, kerosene and MTBE) as well as petrochemical feedstocks. Report.az notes that SOCAR completed the front-end engineering design phase this month. Our earlier notes covered the Apollo memoranda signed in Washington on 1 December; the refinery financing framework and the Fluor appointment are the new steps."
+      ]
+    }
+  ],
+  "why": [
+    "A US asset manager financing a Caucasus refinery with equity, not loans, is a template other large infrastructure projects in the region can follow, and it signals that US capital is ready to take long-term exposure to Azerbaijan.",
+    "With Fluor running the cost review and the EPC tender, the next 12 months bring concrete openings for US and international contractors, equipment suppliers, engineers and lenders.",
+    "For GESA Group&rsquo;s US&ndash;Caucasus bridge, the project shows how US finance and US engineering can come into the region together, the kind of pairing our clients look for on both sides."
+  ],
+  "risk": "The Apollo framework becomes binding only with definitive agreements targeted for March 2027 and Apollo&rsquo;s committee approval, no final investment decision has been taken, and the cost and construction timeline are not yet public.",
+  "sources": [
+    {"title": "SOCAR and Apollo sign agreement on financing new oil refinery in Sumgayit", "outlet": "APA", "date": "12 December 2026", "url": "https://en.apa.az/finance/socar-and-apollo-sign-agreement-on-financing-new-oil-refinery-in-sumgayit-541895"},
+    {"title": "SOCAR and Apollo sign Financing Framework Agreement for new oil refinery in Azerbaijan", "outlet": "Trend", "date": "12 December 2026", "url": "https://www.trend.az/azerbaijan/4256989.html"},
+    {"title": "Fluor Awarded Project Management Consulting Contract for Integrated Refinery and Petrochemical Project in Azerbaijan", "outlet": "Fluor Corporation", "date": "16 December 2026", "url": "https://newsroom.fluor.com/news-releases/news-details/2026/Fluor-Awarded-Project-Management-Consulting-Contract-for-Integrated-Refinery-and-Petrochemical-Project-in-Azerbaijan/default.aspx"},
+    {"title": "Fluor selected by SOCAR for Azerbaijan refinery project management", "outlet": "Trend", "date": "17 December 2026", "url": "https://www.trend.az/azerbaijan/4258984.html"},
+    {"title": "Fluor awarded project management consulting contract for new oil refinery in Azerbaijan", "outlet": "Report.az", "date": "17 December 2026", "url": "https://report.az/en/energy/fluor-awarded-project-management-consulting-contract-for-new-oil-refinery-in-azerbaijan"},
+    {"title": "Shift in nature of economic cooperation with US, says Azerbaijan, as deals signed ahead of G20", "outlet": "Euronews", "date": "13 December 2026", "url": "https://www.euronews.com/2026/12/13/shift-in-nature-of-economic-cooperation-with-us-says-azerbaijan-as-deals-signed-ahead-of-g"}
+  ],
+  "linkedin": "Up to USD 8 billion: that is the financing framework Apollo has signed with SOCAR for a new oil refinery in Sumgayit, Azerbaijan.\n\nSigned in Miami on 12 December, it foresees a non-controlling equity stake by Apollo-managed funds in a plant designed for 6.5 million tonnes of crude a year, with SOCAR keeping control. Definitive agreements are targeted by 31 March 2027. Four days later, Texas-based Fluor said SOCAR had hired it as project management consultant to validate the cost estimate and run the EPC tender.\n\nWhat it means: US capital and US engineering now sit on the same Caucasus project, opening work for contractors, suppliers and lenders. That is the US to Caucasus link GESA Group builds.\n\nSource: APA, Trend, Fluor, December 2026\n\n#USA #Azerbaijan #Energy #Investment #ProjectFinance",
+  "linkedin_status": "awaiting approval"
+}
