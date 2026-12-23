@@ -1,0 +1,44 @@
+{
+  "slug": "ionq-cisco-mastercard-azerbaijan",
+  "date": "2026-12-23",
+  "status": "draft",
+  "countries": ["United States", "Azerbaijan"],
+  "title": "US tech joins Azerbaijan&rsquo;s deal list: <b>IonQ, Cisco and Mastercard</b>",
+  "dek": "On 12 December in Miami, the US quantum computing company IonQ agreed with Azerbaijan&rsquo;s economy ministry to explore a national quantum computing hub, while Cisco and Mastercard signed for centres of excellence with the digital development ministry.",
+  "figs": [
+    ["3", "US technology companies that signed with Azerbaijani ministries in Miami on 12 December: IonQ, Cisco and Mastercard"],
+    ["5", "areas in the IonQ memorandum, from a national quantum computing hub and an on-site quantum computer to quantum-secure solutions"],
+    ["2", "US Trade and Development Agency grants signed the same day, one of them for national cybersecurity infrastructure"]
+  ],
+  "sections": [
+    {
+      "h": "What happened",
+      "p": [
+        "On 12 December 2026, a day before the G20 summit in Florida, Azerbaijani ministers signed five documents with US partners in Miami in the presence of President Ilham Aliyev, according to Report.az. Three of them are with US technology companies, which sets this group apart from the energy, gas and refinery deals that dominated earlier headlines.",
+        "The Ministry of Economy signed a memorandum of understanding with IonQ, the US quantum computing company. It covers five areas: setting up a national quantum computing hub, installing an IonQ quantum computer in Azerbaijan, developing hybrid quantum and classical solutions for industry, training local specialists, and deploying quantum-secure solutions. IonQ has named energy and logistics as its priority sectors. A joint working group will coordinate the work, and each project will need its own written agreement."
+      ]
+    },
+    {
+      "h": "Cisco, Mastercard and USTDA",
+      "p": [
+        "The Ministry of Digital Development and Transport signed a memorandum with Cisco International on a centre of excellence and an agreement with Mastercard on an Azerbaijan Cybersecurity Centre of Excellence. The same ministry signed a grant agreement with the US Trade and Development Agency (USTDA) for a national security operations centre, a national computer emergency response team and a digital forensics centre. A second USTDA grant, for the Alat critical minerals hub feasibility study, was covered in our earlier notes on Alat.",
+        "No financial values were published for the IonQ, Cisco or Mastercard documents. The US Embassy in Baku listed the three among nine economic and commercial agreements signed with US partners around the summit, and Euronews reported that the ministries see them as part of a wider push into digital infrastructure and artificial intelligence alongside the energy deals."
+      ]
+    }
+  ],
+  "why": [
+    "US&ndash;Azerbaijan business is widening from oil, gas and refining into computing, cybersecurity and digital infrastructure, sectors where contracts tend to be smaller but more numerous and open to mid-sized firms.",
+    "The working groups and follow-up agreements to come will create openings for US hardware and software vendors, systems integrators, training providers and their local partners in Baku.",
+    "For GESA Group&rsquo;s US&ndash;Caucasus bridge, it widens the range of US companies with a reason to look at the region beyond energy, and the range of introductions we can make on both sides."
+  ],
+  "risk": "The IonQ and Cisco documents are non-binding memoranda, no values or timelines have been disclosed for any of the three technology deals, and each project still needs separate agreements before money is committed.",
+  "sources": [
+    {"title": "Azerbaijan, IonQ sign memorandum on national quantum computing hub", "outlet": "Trend", "date": "13 December 2026", "url": "https://www.trend.az/azerbaijan/4257010.html"},
+    {"title": "Azerbaijan and IonQ sign agreement to establish national quantum computing center", "outlet": "Azernews", "date": "13 December 2026", "url": "https://www.azernews.az/business/269127.html"},
+    {"title": "Several documents signed in Miami in presence of President Ilham Aliyev", "outlet": "Report.az", "date": "13 December 2026", "url": "https://report.az/en/foreign-politics/several-documents-signed-in-miami-in-presence-of-president-ilham-aliyev"},
+    {"title": "Embassy: cooperation between US and Azerbaijani business communities is expanding", "outlet": "APA", "date": "16 December 2026", "url": "https://en.apa.az/foreign-policy/embassy-cooperation-between-us-and-azerbaijani-business-communities-is-expanding-542671"},
+    {"title": "Azerbaijan deepens US economic ties and backs stability belt at Miami G20", "outlet": "Euronews", "date": "17 December 2026", "url": "https://euronews.com/2026/12/17/azerbaijan-deepens-us-economic-ties-and-backs-stability-belt-at-miami-g20"}
+  ],
+  "linkedin": "Three US technology companies signed with Azerbaijani ministries in Miami on 12 December, the day before the G20 summit.\n\nIonQ agreed with the Ministry of Economy to explore a national quantum computing hub, including installing an IonQ quantum computer in Azerbaijan, with energy and logistics as priority sectors. Cisco signed a memorandum on a centre of excellence, and Mastercard an agreement on a cybersecurity centre of excellence, both with the Ministry of Digital Development and Transport. The US Trade and Development Agency added a grant for national cybersecurity infrastructure.\n\nWhat it means: US business with Azerbaijan is moving beyond oil and gas into computing and cyber, opening work for US tech vendors, integrators and trainers. That is the kind of link GESA Group builds across the US to Caucasus bridge.\n\nSource: Trend, Report.az, Euronews, December 2026\n\n#USA #Azerbaijan #Technology #QuantumComputing #Investment",
+  "linkedin_status": "awaiting approval"
+}
